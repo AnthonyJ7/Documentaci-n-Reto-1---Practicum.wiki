@@ -5,7 +5,7 @@
 **Duración:** 2 horas  
 **Reto:** Reto 01 – Homologación de Carreras con Power BI
 
-# Herramientas  Utilizar
+# Herramientas a Utilizar
 
 ## Power Bi:
 
