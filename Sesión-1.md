@@ -6,7 +6,7 @@
 * Pagina Excel para filtros: https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759
 
 **Videos informativos:**
-* Power BI: https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759
+* Power BI: https://www.youtube.com/watch?v=vufMFnWpINo
 * Excel: https://www.youtube.com/watch?v=mats7wAKvG8
 
 
