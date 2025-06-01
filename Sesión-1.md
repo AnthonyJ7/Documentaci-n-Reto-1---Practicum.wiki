@@ -1,10 +1,17 @@
-**Materia:** Practicum Data & IA  
-**Universidad:** Universidad Técnica Particular de Loja (UTPL)  
-**Estudiante:** Jhordy Anthony Agila Saraguro  
 **Fecha:** 01 de junio de 2025  
 **Duración:** 2 horas  
 **Reto:** Reto 01 – Homologación de Carreras con Power BI  
-**Herramienta utilizada:** Microsoft Excel (exploración inicial del dataset)
+**Herramienta utilizada:** 
+* Microsoft Excel (exploración inicial del dataset)
+* Pagina Excel para filtros: https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759
+
+**Videos informativos:**
+* Power BI: https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759
+* Excel: https://www.youtube.com/watch?v=mats7wAKvG8
+
+
+
+
 
 ---
 
