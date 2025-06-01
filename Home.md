@@ -1,4 +1,4 @@
-# 🧾 Documentacion de trabajo – Sesión 1
+# 🧾 Sesión 1
 
 **Materia:** Practicum Data & IA  
 **Universidad:** Universidad Técnica Particular de Loja (UTPL)  
