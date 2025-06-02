@@ -2,13 +2,14 @@
 **Duración:** 2 horas  
 **Reto:** Homologación de carreras (UTPL)  
 **Herramientas utilizadas:** 
-* Google Colab (Entorno de ejecución local)
+* Google Colab [Notebook de trabajo](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing) 
 * Python (Lenguaje de Programación)  
 
 **Videos informativos:** 
 * Google Colab: https://www.youtube.com/watch?v=mLqLYaOApIg
 * Python en Colab: https://www.youtube.com/watch?v=ZwtDVIVB58A
 * Librería Pandas: https://www.youtube.com/watch?v=PvNKKrPE0AI
+
 ---
 
 ## 🎯 Objetivo general de la sesión  
