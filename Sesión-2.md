@@ -1,10 +1,11 @@
 **Fecha:** 02 de junio del 2025  
 **Duración:** 2 horas  
 **Reto:** Homologación de carreras (UTPL)  
-**Entorno:** Google Colab  
 **Herramientas utilizadas:** 
-* Videos informativos
+* Google Colab (Entorno de ejecución local)
+* Python (Lenguaje de Programación)  
 
+**Videos informativos:** 
 
 ---
 
