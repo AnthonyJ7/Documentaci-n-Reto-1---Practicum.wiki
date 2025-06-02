@@ -53,7 +53,7 @@ Filtrar las carreras de la UTPL y construir datasets **limpios y reducidos** que
 
 ---
 
-## 📌 Próximos pasos — **Sesión 3**
+## 📌 Próximos pasos (**Sesión 3**)
 
 - Implementar **RapidFuzz** para emparejar cada `NOMBRE_CARRERA` de UTPL con las carreras más similares del resto de universidades.  
 - Calcular el porcentaje de similitud y generar un archivo de coincidencias (`matches_utpl.xlsx` o `.csv`) que servirá como base de carga en Power BI.
