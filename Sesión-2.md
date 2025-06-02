@@ -1,6 +1,3 @@
-# 🧾 Documento de trabajo – Sesión 2 de 12  
-**Materia:** Practicum Data & IA  
-**Estudiante:** [Tu nombre]  
 **Fecha:** 2 jun 2025  
 **Duración:** 2 h  
 **Reto:** Homologación de carreras (UTPL)  
