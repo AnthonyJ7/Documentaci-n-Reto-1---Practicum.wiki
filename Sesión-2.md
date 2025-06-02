@@ -11,7 +11,7 @@
 * Librería Pandas: https://www.youtube.com/watch?v=PvNKKrPE0AI
 ---
 
-## 🎯 Objetivo  
+## 🎯 Objetivo general de la sesión  
 Filtrar las carreras de la UTPL y construir datasets **limpios y reducidos** que sirvan de entrada al emparejamiento semántico (fuzzy matching) de la próxima sesión.
 
 ---
@@ -56,7 +56,3 @@ Filtrar las carreras de la UTPL y construir datasets **limpios y reducidos** que
 
 - Implementar **RapidFuzz** para emparejar cada `NOMBRE_CARRERA` de UTPL con las carreras más similares del resto de universidades.  
 - Calcular el porcentaje de similitud y generar un archivo de coincidencias (`matches_utpl.xlsx` o `.csv`) que servirá como base de carga en Power BI.
-
----
-
-**Fin de la Sesión 2 – datos limpios y listos para fuzzy matching.**  
