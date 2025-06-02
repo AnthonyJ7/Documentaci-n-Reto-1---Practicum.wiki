@@ -6,7 +6,9 @@
 * Python (Lenguaje de Programación)  
 
 **Videos informativos:** 
-
+* Google Colab: https://www.youtube.com/watch?v=mLqLYaOApIg
+* Python en Colab: https://www.youtube.com/watch?v=ZwtDVIVB58A
+* Librería Pandas: https://www.youtube.com/watch?v=PvNKKrPE0AI
 ---
 
 ## 🎯 Objetivo  
