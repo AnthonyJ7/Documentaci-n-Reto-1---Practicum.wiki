@@ -3,6 +3,8 @@
 **Reto:** Homologación de carreras (UTPL)  
 **Entorno:** Google Colab  
 **Herramientas utilizadas:** 
+* Videos informativos
+
 
 ---
 
