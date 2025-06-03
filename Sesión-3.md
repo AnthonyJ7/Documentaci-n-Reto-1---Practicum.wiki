@@ -1,8 +1,16 @@
 **Fecha:** 03 de junio del 2025  
 **Duración:** 2 horas  
-**Reto:** Homologación de Carreras (UTPL)  
-**Entorno:** Google Colab  
-**Notebook:** [Ver en Google Colab](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing)
+**Reto:** Homologación de Carreras (UTPL)   
+**Herramientas utilizadas:** 
+* Google Colab [Notebook de trabajo](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing) 
+* Python (Lenguaje de Programación)  
+
+**Documentos informativos:** 
+* Python RapidFuzzy (Github): https://github-com.translate.goog/rapidfuzz/RapidFuzz?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc
+* Python RapidFuzzy (Linkedin): https://es.linkedin.com/pulse/rapidfuzz-potencia-tu-análisis-de-datos-con-texto-y-magaña-fuentes-0j1xc
+
+**Videos informativos:** 
+* Python RapidFuzzy: https://www.youtube.com/watch?v=k4fEvUlqU3U
 
 ---
 
