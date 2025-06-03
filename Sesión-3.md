@@ -6,7 +6,7 @@
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Objetivo general de la sesión 
 
 Aplicar emparejamiento semántico (fuzzy matching) entre las carreras ofertadas por la Universidad Técnica Particular de Loja (UTPL) y el resto de universidades ecuatorianas. Utilizar la librería `RapidFuzz` para obtener las coincidencias más similares, con su respectivo porcentaje de similitud textual, y generar una tabla enriquecida lista para análisis en Power BI.
 
