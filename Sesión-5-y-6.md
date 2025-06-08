@@ -5,7 +5,7 @@
 
 ---
 
-## 🎯 Objetivo general
+## 🎯 Objetivo general de la sesión 
 
 Diseñar, estructurar y completar la serie de dashboards interactivos que visualizan los resultados del emparejamiento de carreras entre la UTPL y otras universidades del Ecuador, basados en similitud textual.
 
