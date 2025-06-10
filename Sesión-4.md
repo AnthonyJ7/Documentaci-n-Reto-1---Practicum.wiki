@@ -1,5 +1,5 @@
 **Fecha:** 03 de junio del 2025  
-**Duración:** 2 horas  
+**Duración:** 3 horas  
 **Reto:** Homologación de Carreras (UTPL)  
 **Entorno:** Power BI Desktop  
 **Origen de datos:** emparejamientos_utpl.xlsx (generado en la Sesión 3)
