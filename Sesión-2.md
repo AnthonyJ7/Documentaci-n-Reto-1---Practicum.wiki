@@ -1,5 +1,5 @@
 **Fecha:** 02 de junio del 2025  
-**Duración:** 3 horas  
+**Duración:** 4 horas  
 **Reto:** Homologación de carreras (UTPL)  
 **Herramientas utilizadas:** 
 * Google Colab [Notebook de trabajo](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing) 
