@@ -1,4 +1,4 @@
-**Fecha:** 03 de junio del 2025  
+**Fecha:** 04 de junio del 2025  
 **Duración:** 5 horas  
 **Reto:** Homologación de Carreras (UTPL)  
 **Entorno:** Power BI Desktop  
