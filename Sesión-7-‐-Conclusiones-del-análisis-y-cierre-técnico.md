@@ -1,5 +1,5 @@
 **Fecha:** 10 de junio del 2025  
-**Duración:** 1 horas  
+**Duración:** 5 horas  
 **Archivo principal:** `Reto 1 - Practicum Datos & IA.pbix`  
 **Notebook de procesamiento:** [Google Colab](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing)
 
