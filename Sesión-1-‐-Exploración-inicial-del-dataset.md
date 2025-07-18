@@ -1,5 +1,5 @@
 **Fecha:** 01 de junio de 2025  
-**Duración:** 3 horas  
+**Duración:** 5 horas  
 **Reto:** Reto 01 – Homologación de Carreras con Power BI  
 **Herramienta utilizada:** 
 * Microsoft Excel (exploración inicial del dataset)
