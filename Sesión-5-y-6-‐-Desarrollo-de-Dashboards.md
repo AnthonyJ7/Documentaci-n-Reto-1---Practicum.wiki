@@ -1,5 +1,5 @@
 **Fecha:** 5, 6 y 7 de junio del 2025  
-**Duración:** 6 horas (3 dashboards × 2 horas cada uno)  
+**Duración:** 10 horas (3 dashboards)  
 **Archivo final:** `Reto 1 - Practicum Datos & IA.pbix`  
 **Enlace Colab:** [Google Colab – Preprocesamiento y Matching](https://colab.research.google.com/drive/1H_PkQWb_lopMdOyNPBOZKkKtstiq_dUo?usp=sharing)
 
